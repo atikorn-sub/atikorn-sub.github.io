@@ -258,7 +258,16 @@ main { max-width: 980px; margin: 0 auto; padding: 0 16px; }
 .commit-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
 .commit-head h3 { font-size: 1.12rem; }
 .period { font-family: var(--mono); font-size: .8rem; color: var(--muted); white-space: nowrap; }
-.company { color: var(--green); font-family: var(--mono); font-size: .9rem; margin: 2px 0 10px; }
+.company {
+  display: flex; align-items: center; gap: 8px;
+  color: var(--green); font-family: var(--mono); font-size: .9rem; margin: 4px 0 10px;
+}
+.company-logo {
+  width: 24px; height: 24px; flex: 0 0 auto;
+  object-fit: contain; border-radius: 6px;
+  background: #fff; padding: 2px;
+  border: 1px solid var(--border);
+}
 .diff { list-style: none; margin: 0; padding: 0; }
 .diff li { position: relative; padding-left: 22px; margin-bottom: 4px; color: var(--muted); }
 .diff li::before { content: "+"; position: absolute; left: 4px; color: var(--green); font-family: var(--mono); font-weight: 700; }

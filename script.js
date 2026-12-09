@@ -301,6 +301,9 @@ function render() {
       const end = e.end ? t(e.end) : ui.present;
       const period = t(e.start) === end ? end : `${t(e.start)} – ${end}`;
       const head = i === 0 ? ` <span class="ref">(HEAD → main)</span>` : "";
+      const logo = e.logo
+        ? `<img class="company-logo" src="${esc(e.logo)}" alt="" width="24" height="24" loading="lazy" onerror="this.remove()">`
+        : "";
       return `
         <article class="commit${e.end ? "" : " current"}">
           <span class="commit-dot"></span>
@@ -309,7 +312,7 @@ function render() {
             <h3>${esc(t(e.role))}</h3>
             <span class="period">${esc(period)}</span>
           </div>
-          <p class="company">@ ${esc(t(e.company))}</p>
+          <p class="company">${logo}<span>@ ${esc(t(e.company))}</span></p>
           <ul class="diff">${t(e.bullets).map((b) => `<li>${esc(b)}</li>`).join("")}</ul>
           ${tagsHtml(e.tags)}
         </article>`;

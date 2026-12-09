@@ -49,15 +49,16 @@ const RESUME = {
   profile: {
     en: {
       name: "Atikorn Subsuieng",
-      role: "Software Developer · K2 & SQL",
-      tagline: "I build workflow automation and data-heavy financial systems — and I'm growing into a full-stack developer.",
+      role: "Software & IoT Developer",
+      tagline: "I build custom software, IoT automation, and data-heavy systems — bridging laboratory operations, SQL, and full-stack development.",
       location: "Ayutthaya, Thailand",
       about:
-        "I'm a developer who loves turning complex business processes into reliable systems. " +
-        "Day to day I work on the K2 platform (BPA/RPA) and write SQL Server stored procedures, views and queries " +
+        "I'm a developer who loves turning complex technical and business processes into reliable systems. " +
+        "Currently I develop custom software, GUIs, dashboards, and IoT automation solutions for laboratory operations at NMB-Minebea Thai Ltd. " +
+        "Previously I built enterprise workflow automation on the K2 platform (BPA/RPA) and tuned SQL Server stored procedures, views and queries " +
         "for large-scale financial operations. I've also built a full-stack e-commerce site with React, a REST API " +
         "and MySQL, plus internal apps with Microsoft Power Platform. I learn fast, enjoy teamwork and presenting, " +
-        "and I'm now leveling up toward full-stack development.",
+        "and continue leveling up toward full-stack development.",
       stats: [
         { value: "2024", label: "Started as a developer" },
         { value: "3.96", label: "GPAX, Information Systems" },
@@ -66,15 +67,16 @@ const RESUME = {
     },
     th: {
       name: "อธิกร สืบซึ้ง",
-      role: "Software Developer · K2 & SQL",
-      tagline: "พัฒนาระบบ Workflow Automation และระบบการเงินที่มีข้อมูลขนาดใหญ่ และกำลังพัฒนาตัวเองสู่ Full-stack Developer/Back-end Developer/System Analyst",
+      role: "Software & IoT Developer",
+      tagline: "พัฒนาซอฟต์แวร์เฉพาะทาง ระบบ IoT & Automation และระบบฐานข้อมูลขนาดใหญ่ ต่อยอดสู่ Full-stack Developer",
       location: "พระนครศรีอยุธยา, ประเทศไทย",
       about:
-        "เป็นนักพัฒนาที่ชอบเปลี่ยนกระบวนการทางธุรกิจที่ซับซ้อนให้กลายเป็นระบบที่ใช้งานได้จริง " +
-        "งานประจำคือพัฒนาบนแพลตฟอร์ม K2 (BPA/RPA) และเขียน Stored Procedure, View และ Query บน SQL Server " +
-        "สำหรับงานการเงินที่มีข้อมูลขนาดใหญ่ นอกจากนี้ยังเคยพัฒนาเว็บ E-Commerce แบบ Full-stack ด้วย React, REST API " +
-        "และ MySQL รวมถึงแอปภายในองค์กรด้วย Microsoft Power Platform เรียนรู้เร็ว ทำงานเป็นทีมได้ดี ชอบการนำเสนอ " +
-        "และกำลังต่อยอดตัวเองสู่การเป็น Full-stack Developer",
+        "เป็นนักพัฒนาที่ชอบเปลี่ยนกระบวนการทางเทคนิคและธุรกิจที่ซับซ้อนให้กลายเป็นระบบที่ใช้งานได้จริง " +
+        "ปัจจุบันพัฒนาซอฟต์แวร์เฉพาะทาง GUI, Dashboard และระบบ IoT & Automation สำหรับงานห้องปฏิบัติการที่บริษัท เอ็นเอ็มบี-มินีแบ ไทย จำกัด " +
+        "ก่อนหน้านี้มีประสบการณ์พัฒนา Workflow Automation บนแพลตฟอร์ม K2 (BPA/RPA) และเขียน Stored Procedure, View และ Query บน SQL Server " +
+        "สำหรับงานการเงินที่มีข้อมูลขนาดใหญ่ รวมถึงพัฒนาเว็บ E-Commerce แบบ Full-stack ด้วย React, REST API " +
+        "และ MySQL และแอปภายในองค์กรด้วย Microsoft Power Platform เรียนรู้เร็ว ทำงานเป็นทีมได้ดี ชอบการนำเสนอ " +
+        "และยังคงต่อยอดตัวเองสู่การเป็น Full-stack Developer",
       stats: [
         { value: "2567", label: "เริ่มทำงานสาย Developer" },
         { value: "3.96", label: "เกรดเฉลี่ย ระบบสารสนเทศ" },
@@ -85,6 +87,8 @@ const RESUME = {
 
   /* ---------- ทักษะ (ชื่อเทคโนโลยีใช้ภาษาอังกฤษทั้งสองภาษา) ---------- */
   skills: [
+    { key: "iot", group: { en: "IoT & Automation", th: "IoT และระบบอัตโนมัติ" },
+      items: ["IoT Systems", "Systems Integration", "GUI & Dashboards", "Automated Data Extraction", "ISO 45001 / 14001"] },
     { key: "database", group: { en: "Database", th: "ฐานข้อมูล" },
       items: ["Microsoft SQL Server", "T-SQL", "Stored Procedures", "Views", "Query Optimization", "MySQL"] },
     { key: "workflow", group: { en: "Workflow & Low-code", th: "Workflow & Low-code" },
@@ -100,7 +104,29 @@ const RESUME = {
   /* ---------- ประสบการณ์ทำงาน (ใหม่สุดอยู่บน) ---------- */
   experience: [
     {
-      start: { en: "2024", th: "2567" }, end: null, // null = ปัจจุบัน
+      start: { en: "2026", th: "2569" }, end: null, // null = ปัจจุบัน
+      logo: "images/companies/nmb-minebea.png",
+      company: { en: "NMB-Minebea Thai Ltd.", th: "บริษัท เอ็นเอ็มบี-มินีแบ ไทย จำกัด (NMB-Minebea Thai)" },
+      role: { en: "Software & IoT Developer (Laboratory Systems)", th: "เจ้าหน้าที่พัฒนาระบบซอฟต์แวร์และ IoT ประจำห้องปฏิบัติการ" },
+      bullets: {
+        en: [
+          "Build custom software applications, GUIs, and dashboards to support laboratory and operational workflows.",
+          "Design and implement IoT and automation solutions, including automated data extraction and interpretation from analytical instruments.",
+          "Partner with laboratory personnel and cross-functional teams to translate technical processes into functional software solutions.",
+          "Maintain and oversee ISO 45001 and ISO 14001 standards within the laboratory.",
+        ],
+        th: [
+          "พัฒนาซอฟต์แวร์เฉพาะทาง GUI และ Dashboard เพื่อสนับสนุนการทำงานของห้องปฏิบัติการและกระบวนการปฏิบัติงาน",
+          "ออกแบบและพัฒนาระบบ IoT และ Automation รวมถึงการดึงและประมวลผลข้อมูลอัตโนมัติจากเครื่องมือวิเคราะห์",
+          "ประสานงานร่วมกับทีมห้องปฏิบัติการและทีมงานข้ามสายงาน เพื่อเปลี่ยนกระบวนการทางเทคนิคให้เป็นโซลูชันซอฟต์แวร์ที่ใช้งานได้จริง",
+          "ดูแลและรักษามาตรฐานระบบ ISO 45001 และ ISO 14001 ภายในห้องปฏิบัติการ",
+        ],
+      },
+      tags: ["Software Development", "IoT", "Systems Integration", "GUI & Dashboards", "Automation", "ISO 45001 / 14001"],
+    },
+    {
+      start: { en: "2024", th: "2567" }, end: { en: "2026", th: "2569" },
+      logo: "images/companies/i-design.png",
       company: { en: "I-Design Solution Co., Ltd.", th: "บริษัท ไอ-ดีไซน์ โซลูชั่น" },
       role: "Junior Software Developer (K2)",
       bullets: {
@@ -123,6 +149,7 @@ const RESUME = {
     },
     {
       start: { en: "2025", th: "2568" }, end: { en: "2025", th: "2568" },
+      logo: "images/companies/rmutsb.png",
       company: { en: "Rajamangala University of Technology Suvarnabhumi", th: "มหาวิทยาลัยเทคโนโลยีราชมงคลสุวรรณภูมิ" },
       role: { en: "Full-stack Developer · Capstone Project", th: "Full-stack Developer · โครงงานจบ" },
       bullets: {
@@ -143,6 +170,7 @@ const RESUME = {
     },
     {
       start: { en: "2024", th: "2567" }, end: { en: "2024", th: "2567" },
+      logo: "images/companies/f-tech.png",
       company: { en: "F-TECH MFG. (Thailand) Ltd.", th: "F-TECH MFG. (Thailand) Ltd." },
       role: "Software Development Intern · IT Department",
       bullets: {
@@ -161,6 +189,7 @@ const RESUME = {
     },
     {
       start: { en: "2021", th: "2564" }, end: { en: "2025", th: "2568" },
+      logo: "images/companies/bannkruann.png",
       company: { en: "Bannkruann Tutorial School", th: "โรงเรียนกวดวิชาบ้านครูแอน" },
       role: { en: "Assistant Teacher (Part-time)", th: "ผู้ช่วยครู (Part-time)" },
       bullets: {
