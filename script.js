@@ -20,6 +20,15 @@ const esc = (s) =>
 const $ = (id) => document.getElementById(id);
 const tagsHtml = (tags) => `<ul class="tags">${tags.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
 
+// คำนวณอายุอัตโนมัติจากวันเกิดรูปแบบ YYYY-MM-DD (เช็กตรงเดือนและวันตามเวลาเครื่อง)
+const calcAge = (isoDate) => {
+  const [y, m, d] = isoDate.split("-").map(Number);
+  const now = new Date();
+  let age = now.getFullYear() - y;
+  if (now.getMonth() + 1 < m || (now.getMonth() + 1 === m && now.getDate() < d)) age--;
+  return age;
+};
+
 // สร้างเลข commit ปลอม ๆ 7 หลักจากชื่อบริษัท (ได้ค่าเดิมทุกครั้ง)
 const fakeHash = (str) => {
   let h = 2166136261;
@@ -277,6 +286,9 @@ function render() {
   $("role").textContent = p.role;
   typeText($("tagline"), p.tagline);
   $("location").textContent = p.location;
+  if ($("age") && RESUME.profile.birthDate) {
+    $("age").textContent = ui.ageLabel(calcAge(RESUME.profile.birthDate));
+  }
   $("aboutText").textContent = p.about;
   $("stats").innerHTML = p.stats
     .map((s) => `<div class="stat"><strong>${esc(s.value)}</strong><span>${esc(s.label)}</span></div>`)

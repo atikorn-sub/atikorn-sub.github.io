@@ -23,6 +23,7 @@ const RESUME = {
       roles: "interested_roles", note: "note",
       perMonth: "/ month", negotiable: "negotiable", tbd: "TBD", playPause: "Play or pause the video",
       copy: "Copy", copied: "Copied ✓", open: "Open", close: "Close",
+      ageLabel: (n) => `Age ${n}`,
       rowsAffected: (n) => `(${n} rows affected)`,
     },
     th: {
@@ -41,12 +42,14 @@ const RESUME = {
       roles: "ตำแหน่งที่สนใจ", note: "หมายเหตุ",
       perMonth: "บาท / เดือน", negotiable: "ต่อรองได้", tbd: "แจ้งภายหลัง", playPause: "เล่นหรือหยุดวิดีโอ",
       copy: "คัดลอก", copied: "คัดลอกแล้ว ✓", open: "เปิด", close: "ปิด",
+      ageLabel: (n) => `อายุ ${n} ปี`,
       rowsAffected: (n) => `(${n} rows affected)`,
     },
   },
 
   /* ---------- ข้อมูลส่วนตัว ---------- */
   profile: {
+    birthDate: "2002-09-04", // 4 กันยายน 2545 — ใช้คำนวณอายุอัตโนมัติ
     en: {
       name: "Atikorn Subsuieng",
       role: "Software & IoT Developer",
@@ -366,9 +369,9 @@ const RESUME = {
       },
       // รางวัลเด่น: ใส่ 2 รูปขึ้นไป = สไลด์โชว์เลื่อนอัตโนมัติ (ค่าเริ่มต้นทุก 3 วิ) / 1 รูป = รูปนิ่ง / ไม่ใส่ = ไอคอน
       images: [
+        "images/achievements/cwie-1st-3.jpg",
         "images/achievements/cwie-1st-1.jpg",
         "images/achievements/cwie-1st-2.jpg",
-        "images/achievements/cwie-1st-3.jpg",
       ],
       // ตั้งค่าสไลด์โชว์เฉพาะกล่องนี้: delay = เวลาต่อรูป (มิลลิวินาที, 4500 = 4.5 วิ)
       // effect: "fade" = ภาพค่อย ๆ จางเข้า-ออกแบบซูมนิด ๆ / "slide" = เลื่อนซ้าย-ขวา (ค่าเริ่มต้น)
